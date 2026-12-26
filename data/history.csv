@@ -329,3 +329,6 @@ checkedAt,name,slug,url,expect,status,latencyMs,ok,error
 2026-12-25T21:52:35.346Z,GitHub,github,https://github.com,200,200,146,true,
 2026-12-25T21:52:35.346Z,Google,google,https://www.google.com,200,200,153,true,
 2026-12-25T21:52:35.346Z,Enrique Lab,enrique-lab,https://enrique-lab.my.id,200,200,2379,true,
+2026-12-26T02:06:52.948Z,GitHub,github,https://github.com,200,200,102,true,
+2026-12-26T02:06:52.948Z,Google,google,https://www.google.com,200,200,97,true,
+2026-12-26T02:06:52.948Z,Enrique Lab,enrique-lab,https://enrique-lab.my.id,200,200,2029,true,
