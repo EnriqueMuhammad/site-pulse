@@ -380,3 +380,6 @@ checkedAt,name,slug,url,expect,status,latencyMs,ok,error
 2026-12-30T08:30:08.913Z,GitHub,github,https://github.com,200,200,60,true,
 2026-12-30T08:30:08.913Z,Google,google,https://www.google.com,200,200,90,true,
 2026-12-30T08:30:08.913Z,Enrique Lab,enrique-lab,https://enrique-lab.my.id,200,200,970,true,
+2026-12-30T16:28:40.788Z,GitHub,github,https://github.com,200,200,141,true,
+2026-12-30T16:28:40.788Z,Google,google,https://www.google.com,200,200,118,true,
+2026-12-30T16:28:40.788Z,Enrique Lab,enrique-lab,https://enrique-lab.my.id,200,200,1189,true,
